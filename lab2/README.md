@@ -15,11 +15,13 @@ Please run the following instructions before starting any lab to make sure you h
 3. `git push origin main`
 
 ## Hello World!
-The source is [here](./src/hello_world.c)  
+In order to introduce you to the C programming language, we will be going over a simple program that displays the phrase `Hello world` on the screen. The [source code](src/hello_world.c) is under `lab2/src/hello_world.c`. To get any C program running, here are the steps you must follow:
+
+1. **Write the source code** (in this case, we have given you the source code and will be explaining it in the next section)
+2. **Compile the source code**
+3. **Executing the compiled binary executable**
 
 ### Run-down
-Some of you may have seen this snippet of code before, it simply prints the string `"Hello world"` to console.
-
 Let us go through the each components in this code snippet:
 
 - `#include <stdio.h>`
@@ -46,7 +48,7 @@ Let us go through the each components in this code snippet:
 
 ### Compilation
 #### Overview
-Cool, now we have the code for the program, but how do we actually run the program? While programmers can understand the source code, we need to translate it for the machine. This step is called **compilation**.  
+Cool, now we have the code for the program, but how do we actually run the program? While programmers can understand the source code, but machines can't, we need to translate it for the machine. This step is called **compilation**.  
 We will be using `gcc` for this course, it is a powerful C compiler  
 The easiest call to it is simply just `gcc [source file]`, i.e. `gcc hello_world.c`  
 If you do this, you'll notice an `a.out` file has been created, it is indeed the compiled program since we did not specify a name for the output  
@@ -68,10 +70,10 @@ Putting everything together: `gcc -Wall -Werror -o hello_world hello_world.c`
 It is a pain to remember and type the command everytime you wish to compile. This introduces inefficiency and possibility for error.
 Makefile is an easy way to keep our make environment consistent.
 
-You can learn how to use the Makefile we've provided [here](#how-to-use-a-makefile)
+We have provided a Makefile for this lab under `/lab2`. You can learn how to use the Makefile we've provided by reading the [appendix](#how-to-use-a-makefile).
 
 ### Execution
-Awesome, now we have compiled the program. How do we run it? Since it's a program, you can run the same way you run `gcc`. Try it out.
+Awesome, now we have compiled the program to a binary executable. How do we run it? Since it's a binary executable, you can run it the same way you run `gcc`, e.g. `hello_world`. Try it out!
 
 You will most likely get an error that says something like `command not found`. Now what is that?
 
@@ -103,7 +105,7 @@ Here are some data types:
 ## Conditionals
 Conditionals are useful for describing different possible behaviors.  
 
-Consider this [code snippet](./src/conditional.c)  
+Consider this [code snippet](./src/conditional.c) at `lab2/src/conditional.c`.  
 Feel free to compile and play around with the program and guess what it does.
 
 Notice the construct of `if ([expression])`, you may consider these `if` statements functions that only gets executed if the expression is `true`
@@ -111,25 +113,25 @@ Notice the construct of `if ([expression])`, you may consider these `if` stateme
 ## Loops
 Loops are useful for running the same operation multiple times, as we don't want to copy paste the same code multiple times or if the amount of runs is unknown at compile time.
 
-Consider this [code snippet](./src/loop.c)  
+Consider this [code snippet](./src/loop.c) at `lab2/src/loop.c`.  
 Feel free to compile and play around with the program and guess what it does.
 
 There are two different loop constructs, `for` loop and `while` loop.  
 
-Here is the construct of a `for` loop: `for ([initialize]; [conditional]; [iteration]) { [body] }`
+Here is the construct of a `for` loop: `for ([initialize]; [condition]; [iteration]) { [body] }`
 - `[initialize]`, `i = 0` in our case, is executed once at the beginning
-- `[conditional]`, `i < count` in our case, is resolved once right after initialize, then resolved every time the `[body]` finishes executing
+- `[condition]`, `i < count` in our case, is resolved once right after initialize, then resolved every time the `[body]` finishes executing
     * If `[condition]` resolved to `true` the loop continues and vice versa
-- `[iteration]`, `i = i + 1` in our case, is executed right after every `[conditional]` except for the first one
+- `[iteration]`, `i = i + 1` in our case, is executed right after every `[condition]` except for the first one
 
-Here is the construct of a `while` loop: `while ([conditional]) { [body] }`
+Here is the construct of a `while` loop: `while ([condition]) { [body] }`
 - `[condition]` is resolved once at the beginning, then every time `[body]` was finishes executing
     * If `[condition]` resolved to `true` the loop continues and vice versa
 
 ## Assignment
 ### 1. Data types
 #### Overview
-You will modify [num_comps.c](./src/num_comps.c). You will do three computation for each of four data types.
+You will modify [num_comps.c](./src/num_comp.c). You will do three computation for each of four data types.
 
 The computation are as follows:
 1. `-22 * 33`
