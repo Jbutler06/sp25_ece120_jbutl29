@@ -131,7 +131,7 @@ Here is the construct of a `while` loop: `while ([condition]) { [body] }`
 ## Assignment
 ### 1. Data types
 #### Overview
-You will modify [num_comps.c](./src/num_comp.c). You will do three computation for each of four data types.
+You will modify [num_comps.c](./src/num_comps.c). You will do three computation for each of four data types.
 
 The computation are as follows:
 1. `-22 * 33`
