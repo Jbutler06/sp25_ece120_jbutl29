@@ -19,7 +19,7 @@ In order to introduce you to the C programming language, we will be going over a
 
 1. **Write the source code** (in this case, we have given you the source code and will be explaining it in the next section)
 2. **Compile the source code**
-3. **Executing the compiled binary executable**
+3. **Execute the compiled binary executable**
 
 ### Run-down
 Let us go through the each components in this code snippet:
