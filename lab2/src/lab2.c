@@ -2,8 +2,9 @@
 #include <math.h>
 
 int main() {   
-    int a;
-    for (a = 256; a > 1; a = sqrt(a)) {        
+    int a = 65536;
+    while ( a > 1) {    
+        a = sqrt(a);
         printf("%d\n",a);
     }
 
