@@ -1,0 +1,16 @@
+0.7
+2020.2
+May  7 2023
+15:10:42
+/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/ip/full_adder_ece120_and_2_0_0/sim/full_adder_ece120_and_2_0_0.sv,1739573792,systemVerilog,,/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/ip/full_adder_ece120_and_2_0_1/sim/full_adder_ece120_and_2_0_1.sv,,full_adder_ece120_and_2_0_0,,uvm,,,,,,
+/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/ip/full_adder_ece120_and_2_0_1/sim/full_adder_ece120_and_2_0_1.sv,1739573792,systemVerilog,,/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/ip/full_adder_ece120_and_2_0_2/sim/full_adder_ece120_and_2_0_2.sv,,full_adder_ece120_and_2_0_1,,uvm,,,,,,
+/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/ip/full_adder_ece120_and_2_0_2/sim/full_adder_ece120_and_2_0_2.sv,1739573792,systemVerilog,,/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/ipshared/cea7/src/ece120_xor_2.sv,,full_adder_ece120_and_2_0_2,,uvm,,,,,,
+/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/ip/full_adder_ece120_or_3_0_0/sim/full_adder_ece120_or_3_0_0.sv,1739573792,systemVerilog,,,,full_adder_ece120_or_3_0_0,,uvm,,,,,,
+/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/ip/full_adder_ece120_xor_2_0_0/sim/full_adder_ece120_xor_2_0_0.sv,1739573792,systemVerilog,,/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/ip/full_adder_ece120_xor_2_0_1/sim/full_adder_ece120_xor_2_0_1.sv,,full_adder_ece120_xor_2_0_0,,uvm,,,,,,
+/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/ip/full_adder_ece120_xor_2_0_1/sim/full_adder_ece120_xor_2_0_1.sv,1739573792,systemVerilog,,/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/ipshared/5b29/src/ece120_or_3.sv,,full_adder_ece120_xor_2_0_1,,uvm,,,,,,
+/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/ipshared/5b29/src/ece120_or_3.sv,1739573792,systemVerilog,,/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/ip/full_adder_ece120_or_3_0_0/sim/full_adder_ece120_or_3_0_0.sv,,ece120_or_3,,uvm,,,,,,
+/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/ipshared/646e/src/ece120_and_2.sv,1739573792,systemVerilog,,/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/ip/full_adder_ece120_and_2_0_0/sim/full_adder_ece120_and_2_0_0.sv,,ece120_and_2,,uvm,,,,,,
+/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/ipshared/cea7/src/ece120_xor_2.sv,1739573792,systemVerilog,,/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/ip/full_adder_ece120_xor_2_0_0/sim/full_adder_ece120_xor_2_0_0.sv,,ece120_xor_2,,uvm,,,,,,
+/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/sim/full_adder.v,1739573792,verilog,,,,full_adder,,uvm,,,,,,
+/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.sim/sim_1/behav/xsim/glbl.v,1683266558,verilog,,,,glbl,,uvm,,,,,,
+/home/ubhowmik/ece120/lab3/tb/fa_top_tb.sv,1739567955,systemVerilog,,,,fa_top_tb,,uvm,,,,,,

@@ -1,0 +1,24 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/ipshared/646e/src/ece120_and_2.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ece120_and_2
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/ip/full_adder_ece120_and_2_0_0/sim/full_adder_ece120_and_2_0_0.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module full_adder_ece120_and_2_0_0
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/ip/full_adder_ece120_and_2_0_1/sim/full_adder_ece120_and_2_0_1.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module full_adder_ece120_and_2_0_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/ip/full_adder_ece120_and_2_0_2/sim/full_adder_ece120_and_2_0_2.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module full_adder_ece120_and_2_0_2
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/ipshared/cea7/src/ece120_xor_2.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ece120_xor_2
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/ip/full_adder_ece120_xor_2_0_0/sim/full_adder_ece120_xor_2_0_0.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module full_adder_ece120_xor_2_0_0
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/ip/full_adder_ece120_xor_2_0_1/sim/full_adder_ece120_xor_2_0_1.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module full_adder_ece120_xor_2_0_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/ipshared/5b29/src/ece120_or_3.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ece120_or_3
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/ip/full_adder_ece120_or_3_0_0/sim/full_adder_ece120_or_3_0_0.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module full_adder_ece120_or_3_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.gen/sources_1/bd/full_adder/sim/full_adder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module full_adder
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/ubhowmik/ece120/lab3/tb/fa_top_tb.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fa_top_tb
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/ubhowmik/ece120/hardware/lab3/full_adder/full_adder.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
