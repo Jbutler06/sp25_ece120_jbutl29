@@ -153,9 +153,9 @@ For the final portion of this lab, you will implement an XOR function using only
     - Extra credit will count towards the final grade, even if you otherwise scored 100% on the lab, without exceeding the overall 20% lab cap
 
 **Suggested Reading**
-- [Transistor-transistor logicLinks to an external site.](http://en.wikipedia.org/wiki/Transistor%E2%80%93transistor_logic)
-- [7400 series of TTL integrated circuitsLinks to an external site.](http://en.wikipedia.org/wiki/7400_series)
-- [Digital Logic Pocket Data Book from TILinks to an external site.](https://www.ti.com/lit/ug/scyd013b/scyd013b.pdf)
+- [Transistor-transistor logic](http://en.wikipedia.org/wiki/Transistor%E2%80%93transistor_logic)
+- [7400 series of TTL integrated circuits](http://en.wikipedia.org/wiki/7400_series)
+- [Digital Logic Pocket Data Book from TI](https://www.ti.com/lit/ug/scyd013b/scyd013b.pdf)
 
 ```
 What do I do if I think I have broken parts?
