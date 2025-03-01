@@ -1,6 +1,6 @@
 # Combinational logic implementation with TTL
 
-<font size="6">**Important Note:** To receive full credit for this lab, you **must** complete the worksheet labeled with your pin and chip assignment. Please make sure you bring both the worksheet and your circuit diagram to your demo slot!</font>
+### **Important Note:** To receive full credit for this lab, you **must** complete the worksheet labeled with your pin and chip assignment. Please make sure you bring both the worksheet and your circuit diagram to your demo slot!
 
 ## Introduction
 
