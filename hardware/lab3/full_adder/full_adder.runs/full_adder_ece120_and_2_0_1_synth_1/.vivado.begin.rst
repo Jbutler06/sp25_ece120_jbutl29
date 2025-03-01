@@ -1,5 +1,0 @@
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado" Owner="ubhowmik" Host="fastx3-25.ews.illinois.edu" Pid="523765" HostCore="10" HostMemory="24364136">
-    </Process>
-</ProcessHandle>
