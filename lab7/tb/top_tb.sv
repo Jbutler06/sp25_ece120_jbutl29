@@ -59,7 +59,23 @@ module top_tb;
         reset();
         /*** Insert your coin below ***/
 
-
+        quarter();
+        assertAP(1, 0);
+        quarter();
+        assertAP(0, 0);
+        dime();
+        assertAP(1, 1);
+        dime();
+        assertAP(1, 0);
+        quarter();
+        assertAP(1, 1);
+        dime();
+        assertAP(1, 0);
+        dime();
+        assertAP(0, 0);
+        quarter();
+        assertAP(1, 1);
+        
 
 
 

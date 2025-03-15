@@ -11,7 +11,7 @@ module top_tb;
     vending_machine_control_logic dut(.*);
 
     function logic expected_A(logic S2, logic S1, logic S0, logic A, logic P);
-        expected_A = S2 | S1;
+        expected_A = (~S2 & S1) | (S2 & S0);
     endfunction
 
     function logic actual_A(logic S2, logic S1, logic S0, logic A, logic P);
