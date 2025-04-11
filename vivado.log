@@ -3,16 +3,15 @@
 # SW Build 3865809 on Sun May  7 15:04:56 MDT 2023
 # IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
 # SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
-# Start of session at: Tue Mar 11 21:04:30 2025
-# Process ID: 835702
+# Start of session at: Fri Mar 28 16:56:24 2025
+# Process ID: 246132
 # Current directory: /home/jbutl29/ece120
 # Command line: vivado
 # Log file: /home/jbutl29/ece120/vivado.log
 # Journal file: /home/jbutl29/ece120/vivado.jou
-# Running On: fastx3-23.ews.illinois.edu, OS: Linux, CPU Frequency: 2095.077 MHz, CPU Physical cores: 10, Host memory: 24948 MB
+# Running On: fastx3-24.ews.illinois.edu, OS: Linux, CPU Frequency: 2095.077 MHz, CPU Physical cores: 10, Host memory: 24948 MB
 #-----------------------------------------------------------
 start_gui
-open_project /home/jbutl29/hardware_labs/vending_machine/vending_machine.xpr
 WARNING: [Board 49-26] cannot add Board Part xilinx.com:kc705:part0:1.6 available at /software/xilinx-2023.1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kc705/1.6/board.xml as part xc7k325tffg900-2 specified in board_part file is either invalid or not available
 WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.6 available at /software/xilinx-2023.1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu105/1.6/board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
 WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.7 available at /software/xilinx-2023.1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu105/1.7/board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
@@ -72,21 +71,22 @@ WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216:part0:2.0 availab
 WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at /software/xilinx-2023.1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
 WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670:part0:2.0 available at /software/xilinx-2023.1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670/2.0/board.xml as part xczu67dr-fsve1156-2-i specified in board_part file is either invalid or not available
 WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at /software/xilinx-2023.1/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+open_project /home/jbutl29/hardware_labs/vending_machine/vending_machine.xpr
 Scanning sources...
 Finished scanning sources
 INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/jbutl29/ece120/ip'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/jbutl29/hardware_labs/lab5_ip'.
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/software/xilinx-2023.1/Vivado/2023.1/data/ip'.
-open_project: Time (s): cpu = 00:00:26 ; elapsed = 00:00:15 . Memory (MB): peak = 8296.117 ; gain = 520.645 ; free physical = 5449 ; free virtual = 26970
-update_compile_order -fileset sources_1
-open_bd_design {/home/jbutl29/hardware_labs/vending_machine/vending_machine.srcs/sources_1/bd/lab5/lab5.bd}
-Reading block design file </home/jbutl29/hardware_labs/vending_machine/vending_machine.srcs/sources_1/bd/lab5/lab5.bd>...
-Adding component instance block -- ece.illinois.edu:ece120:ece120_or_2:1.0 - ece120_or_2_0
-Adding component instance block -- ece.illinois.edu:ece120:ece120_or_2:1.0 - ece120_or_2_1
+open_bd_design {/home/jbutl29/hardware_labs/vending_machine/vending_machine.srcs/sources_1/bd/vending_machine/vending_machine.bd}
+Reading block design file </home/jbutl29/hardware_labs/vending_machine/vending_machine.srcs/sources_1/bd/vending_machine/vending_machine.bd>...
+Adding component instance block -- user.org:user:vending_machine_control_logic:1.0 - vending_machine_cont_0
+Adding component instance block -- ece.illinois.edu:ece120:ece120_dff:1.0 - ece120_dff_0
+Adding component instance block -- ece.illinois.edu:ece120:ece120_dff:1.0 - ece120_dff_1
+Adding component instance block -- ece.illinois.edu:ece120:ece120_dff:1.0 - ece120_dff_2
+Adding component instance block -- ece.illinois.edu:ece120:ece120_nand_2:1.0 - ece120_nand_2_0
+Adding component instance block -- ece.illinois.edu:ece120:ece120_nand_2:1.0 - ece120_nand_2_1
 Adding component instance block -- ece.illinois.edu:ece120:ece120_not:1.0 - ece120_not_0
-Adding component instance block -- ece.illinois.edu:ece120:ece120_not:1.0 - ece120_not_1
-Adding component instance block -- ece.illinois.edu:ece120:ece120_and_2:1.0 - ece120_and_2_0
-Adding component instance block -- ece.illinois.edu:ece120:ece120_and_3:1.0 - ece120_and_3_0
-Adding component instance block -- ece.illinois.edu:ece120:ece120_not:1.0 - ece120_not_2
-Successfully read diagram <lab5> from block design file </home/jbutl29/hardware_labs/vending_machine/vending_machine.srcs/sources_1/bd/lab5/lab5.bd>
-open_bd_design: Time (s): cpu = 00:00:08 ; elapsed = 00:00:05 . Memory (MB): peak = 8488.039 ; gain = 0.000 ; free physical = 5070 ; free virtual = 26673
+Successfully read diagram <vending_machine> from block design file </home/jbutl29/hardware_labs/vending_machine/vending_machine.srcs/sources_1/bd/vending_machine/vending_machine.bd>
+exit
+INFO: [Common 17-206] Exiting Vivado at Fri Mar 28 17:15:58 2025...
