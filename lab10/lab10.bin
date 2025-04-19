@@ -18,11 +18,12 @@
 0110 011 010 000000   ; R3 <- M[R2]    , Grab array element     16
 0001 100 011 1 00001  ; R4 <- R3 + 1   , check if element is -1 17
 0000 010 000000100    ; PC <- PC + 4   , Jump to x3023          18
-0000 011 000000001    ; PC <- PC + 1   , Skip Add if not neg    19
-0001 001 001 000 011  ; R1 <- R1 + R3  , Add to SUM             20
-0001 010 010 1 00001  ; R2 <- R2 + 1   , increment address      21
-0000 111 111111001    ; PC <- PC - 7   , Loop to x3016          22  
-0111 001 101 000001   ; M[R5+1] <- R1  , Store SUM in x4001     23
-1111 0000 00100101    ; HALT                                    24
-0100 0000 0000 0000   ; Storage for x4000                       25
-0011 0010 0000 0000   ; Storage for x3200                       26
+0110 011 010 000000   ; R3 <- M[R2]    , Grab array element     19
+0000 011 000000001    ; PC <- PC + 1   , Skip Add if not neg    20
+0001 001 001 000 011  ; R1 <- R1 + R3  , Add to SUM             21
+0001 010 010 1 00001  ; R2 <- R2 + 1   , increment address      22
+0000 111 111111001    ; PC <- PC - 7   , Loop to x3016          23  
+0111 001 101 000001   ; M[R5+1] <- R1  , Store SUM in x4001     24
+1111 0000 00100101    ; HALT                                    25
+0100 0000 0000 0000   ; Storage for x4000                       26
+0011 0010 0000 0000   ; Storage for x3200                       27
