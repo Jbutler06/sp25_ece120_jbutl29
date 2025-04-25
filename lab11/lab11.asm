@@ -11,11 +11,11 @@
 ; R4 - counter for inner loop
 ; R5 - current sum
  
-            x3000
+            .ORIG  x3000
             LD    R1, INPUT           ; Load INPUT into R1 using label
-            LD    R2,x300F            ; Load -1 into R2 from below
+            LD    R2, #13            ; Load -1 into R2 from below
             ADD   R3,R1,R2            ; R3 contains input number -1
-            ADD   R3,,R3,R2           ; R3 contains input number -2
+            ADD   R3,R3,R2            ; R3 contains input number -2
                                       ;   (initializes outer count)
 OUTERLOOP   ADD   R4,R0,R3            ; Copy outer count into inner count
  
@@ -26,15 +26,16 @@ INNERLOOP   ADD   R5,R5,R1            ; Increment sum
             BRzp  INNERLOOP           ; Branch to inner loop if inner count
                                       ;   is positive or zero
             ADD   R1,R0,R5            ; R1 now contains sum result from inner loop
-            LD    R5,x300E            ; Clear R5 (previous sum) to 0
+            LD    R5, #4            ; Clear R5 (previous sum) to 0
             ADD   R3,R3,R2            ; Decrement outer count
-            BRpz  OUTERLOOP           ; Branch to outer loop if outer count
+            BRzp  OUTERLOOP           ; Branch to outer loop if outer count
                                       ;   is positive or zero
  
-            ST  R1,  xxxx            ; factorial result is stored in the memory location (x30FF)
+            ST  R1, RESULT            ; factorial result is stored in the memory location (x30FF)
             HALT
  
            .FILL  x0000               ; Can be used to initialize registers
            .FILL  xFFFF               ; 2's complement of 1 (i.e. -1)
 INPUT      .FILL  x5000
 RESULT     .FILL  x30FF               ; At program completion, the result is stored here
+	   .END
