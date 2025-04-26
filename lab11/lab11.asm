@@ -13,6 +13,8 @@
  
             .ORIG  x3000
             LDI    R1, INPUT           ; Load INPUT into R1 using label
+	    LD    R0, ZERO
+	    LD    R5, ZERO
             LD    R2, #13            ; Load -1 into R2 from below
             ADD   R3,R1,R2            ; R3 contains input number -1
             ADD   R3,R3,R2            ; R3 contains input number -2
@@ -34,7 +36,7 @@ INNERLOOP   ADD   R5,R5,R1            ; Increment sum
             STI  R1, RESULT            ; factorial result is stored in the memory location (x30FF)
             HALT
  
-           .FILL  x0000               ; Can be used to initialize registers
+ZERO       .FILL  x0000               ; Can be used to initialize registers
            .FILL  xFFFF               ; 2's complement of 1 (i.e. -1)
 INPUT      .FILL  x5000
 RESULT     .FILL  x30FF               ; At program completion, the result is stored here

@@ -2,8 +2,9 @@
 // Scope level 0:
 //	Symbol Name       Page Address
 //	----------------  ------------
-//	OUTERLOOP         3004
-//	INNERLOOP         3005
-//	INPUT             3010
-//	RESULT            3011
+//	OUTERLOOP         3006
+//	INNERLOOP         3007
+//	ZERO              3010
+//	INPUT             3012
+//	RESULT            3013
 
