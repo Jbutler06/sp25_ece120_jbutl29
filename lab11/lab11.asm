@@ -12,7 +12,7 @@
 ; R5 - current sum
  
             .ORIG  x3000
-            LD    R1, INPUT           ; Load INPUT into R1 using label
+            LDI    R1, INPUT           ; Load INPUT into R1 using label
             LD    R2, #13            ; Load -1 into R2 from below
             ADD   R3,R1,R2            ; R3 contains input number -1
             ADD   R3,R3,R2            ; R3 contains input number -2
@@ -31,7 +31,7 @@ INNERLOOP   ADD   R5,R5,R1            ; Increment sum
             BRzp  OUTERLOOP           ; Branch to outer loop if outer count
                                       ;   is positive or zero
  
-            ST  R1, RESULT            ; factorial result is stored in the memory location (x30FF)
+            STI  R1, RESULT            ; factorial result is stored in the memory location (x30FF)
             HALT
  
            .FILL  x0000               ; Can be used to initialize registers
