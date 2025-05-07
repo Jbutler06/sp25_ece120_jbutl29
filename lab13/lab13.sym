@@ -1,0 +1,24 @@
+// Symbol table
+// Scope level 0:
+//	Symbol Name       Page Address
+//	----------------  ------------
+//	STR_FIND          3009
+//	NULLEND           300F
+//	ROWLOOP           3013
+//	FIND_OFFSET       3018
+//	SHIFT             3021
+//	COLLOOP           3025
+//	OUTBACK           3028
+//	OUTFORE           302B
+//	DEC_COL           302D
+//	NEXT_CHUNK        302F
+//	BACK              3038
+//	FORE              3039
+//	HEIGHT            303A
+//	WIDTH             303B
+//	INDEX             303C
+//	TEST_A            303D
+//	CHAR_A            303E
+//	DONE              303F
+//	STRING            3040
+
